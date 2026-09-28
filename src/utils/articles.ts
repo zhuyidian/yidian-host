@@ -27,6 +27,20 @@ const ARTICLES_RSS_URL = import.meta.env.ARTICLES_RSS_URL || 'https://articles.y
 
 const fallbackArticles: LatestArticle[] = [
   {
+    date: "2026/09/29",
+    title: "一点API 使用教程(二十八)：API 接口调用说明",
+    excerpt: "一、主流客户端支持的协议",
+    href: "https://articles.yidianhub.com/posts/yidian-api-model1/",
+    meta: '最新文章',
+  },
+  {
+    date: "2026/09/29",
+    title: "一点API 使用教程(四十)：API 接口及模型说明",
+    excerpt: "一、一点API URL说明",
+    href: "https://articles.yidianhub.com/posts/yidian-api-model2/",
+    meta: '最新文章',
+  },
+  {
     date: "2026/09/18",
     title: "一点API 使用教程(三十九)：WorkBuddy使用",
     excerpt: "下载 WorkBuddy",
@@ -101,13 +115,6 @@ const fallbackArticles: LatestArticle[] = [
     title: "一点API 使用教程(二十九)：Token如何减小消耗",
     excerpt: "勤开新对话（避开最大的烧钱坑）",
     href: "https://articles.yidianhub.com/posts/yidian-api-token/",
-    meta: '最新文章',
-  },
-  {
-    date: "2026/09/07",
-    title: "一点API 使用教程(二十八)：API 接口调用说明",
-    excerpt: "一、主流客户端支持的协议",
-    href: "https://articles.yidianhub.com/posts/yidian-api-api/",
     meta: '最新文章',
   },
   {
