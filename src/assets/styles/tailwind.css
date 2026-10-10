@@ -83,6 +83,10 @@
   box-shadow: none;
 }
 
+#header.expanded {
+  height: 100dvh;
+}
+
 #header.expanded nav {
   position: fixed;
   top: 61px;

@@ -4,6 +4,7 @@ export const headerData = {
   links: [
     { text: '首页', href: getPermalink('/') },
     { text: '商城', href: getPermalink('/market') },
+    { text: '网络服务', href: 'https://cloud.yidianhub.com/', target: '_blank' },
     { text: 'API服务', href: 'https://api.yidianhub.com', target: '_blank' },
     { text: '文章', href: 'https://articles.yidianhub.com', target: '_blank' },
     { text: '常用工具', href: getPermalink('/tools') },
