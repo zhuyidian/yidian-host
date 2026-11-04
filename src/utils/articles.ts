@@ -27,6 +27,13 @@ const ARTICLES_RSS_URL = import.meta.env.ARTICLES_RSS_URL || 'https://articles.y
 
 const fallbackArticles: LatestArticle[] = [
   {
+    date: "2026/11/04",
+    title: "Ubuntu20 搭建梯子教程",
+    excerpt: "一、核心思路",
+    href: "https://articles.yidianhub.com/posts/ubuntu20/",
+    meta: '最新文章',
+  },
+  {
     date: "2026/10/10",
     title: "一点API 使用教程(四十)：API 接口及模型说明",
     excerpt: "一、一点API URL说明",
